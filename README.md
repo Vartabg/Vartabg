@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&repeat=true&width=600&lines=Systems+Architect;Automation+Engineer;3D+Web+Developer;Navy+Veteran+%7C+TS%2FSCI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&repeat=true&width=600&lines=Systems+Architect;Automation+Engineer;3D+Web+Developer;Navy+Veteran" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -22,7 +22,7 @@ Garo Vartabedian
 ├── Location:    New York City, NY
 ├── Background:  U.S. Navy · Columbia University (Philosophy, '13)
 ├── Focus:       Automation · AI Integration · 3D Web · Infrastructure
-└── Clearance:   TS/SCI (held during service, 2003–2008)
+└── Service:     U.S. Navy (2003–2008)
 ```
 
 I build systems that eliminate manual work. 20+ years across electro-mechanical systems, building automation (BMS/SCADA), critical infrastructure (UPS/air-gapped networks), and now full-stack software engineering with AI orchestration.
