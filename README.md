@@ -103,9 +103,6 @@ languages_spoken:[English, Armenian, Spanish]
   <a href="https://atxbro.com">
     <img src="https://img.shields.io/badge/-Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00D4FF" />
   </a>
-  <a href="mailto:garo.vartabed@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00D4FF" />
-  </a>
 </p>
 
 <p align="center">
